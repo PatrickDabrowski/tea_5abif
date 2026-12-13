@@ -1,3 +1,3 @@
 # Tea Shop
 
-Erste Schritte
+Eine Auflistung der Top 10 meisten verkauften GPUS
