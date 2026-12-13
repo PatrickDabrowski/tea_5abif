@@ -24,6 +24,17 @@ app.get("/gpus", (req, res) => {
   res.json(gpus);
 });
 
+app.get("/gpus/:id", (req, res) => {
+  const id = parseInt(req.params.id);
+  const gpu = gpus.find(g => g.id === id);
+
+  if (!gpu) {
+    return res.status(404).json({ error: "GPU not found" });
+  }
+
+  res.json(gpu);
+});
+
 // Start the server
 app.listen(port, () => {
   console.log(`Server running at http://localhost:${port}`);
